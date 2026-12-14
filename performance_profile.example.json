@@ -1,0 +1,1 @@
+{"version": 1, "pause": {"base_s": 0.22, "after_intent_s": {"think": 0.34}}, "expression_map": {"neutral": null, "think": null, "warm": null}, "gaze_map": {"think": "left", "warm": "direct"}}
