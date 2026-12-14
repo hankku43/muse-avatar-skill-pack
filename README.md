@@ -1,5 +1,7 @@
 # Muse Avatar Skill Pack · v5.3-RC4.1
 
+![Muse Avatar：會說話的紙頁與聲波](assets/muse-avatar-banner.png)
+
 > **Welcome to the era of installers that end in `.md`.**
 
 *Give your AI assistant a face, a voice, and a personality.*
