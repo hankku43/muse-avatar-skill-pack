@@ -2,6 +2,12 @@
 
 ![Muse Avatar：會說話的紙頁與聲波](assets/muse-avatar-banner.png)
 
+## 演出示範
+
+![Muse Avatar 示範：角色開口說話並眨眼](assets/muse-avatar-demo.gif)
+
+[開啟有聲完整版（MP4）](https://raw.githubusercontent.com/hankku43/muse-avatar-skill-pack/main/assets/muse-avatar-demo.mp4)
+
 > **Welcome to the era of installers that end in `.md`.**
 
 *Give your AI assistant a face, a voice, and a personality.*
